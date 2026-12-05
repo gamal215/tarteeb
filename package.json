@@ -1,0 +1,18 @@
+{
+  "name": "tarteeb",
+  "version": "1.0.0",
+  "description": "ترتيب — Arabic collation: sort Arabic strings the way a reader expects, the same way in Node and the browser. Zero dependencies.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": ["src", "README.md", "README.ar.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": ["arabic", "collation", "sort", "sorting", "alphabetical-order", "arabic-sort", "i18n", "rtl", "locale"],
+  "author": "Gamal Ayman",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
