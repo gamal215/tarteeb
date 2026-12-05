@@ -99,6 +99,14 @@ sort(['البيت', 'كتاب', 'الدرس'], { article: true });
 node --test test/*.test.mjs
 ```
 
+## From a CDN, without npm
+
+jsDelivr serves this repo directly, so you can use it without cloning:
+
+```js
+import { sort } from 'https://cdn.jsdelivr.net/gh/gamal215/tarteeb@main/src/index.mjs';
+```
+
 ## License
 
 MIT. Copyright (c) 2026 Gamal Ayman (جمال أيمن). See `LICENSE`.
