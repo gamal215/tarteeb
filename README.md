@@ -1,5 +1,7 @@
 # Tarteeb · ترتيب
 
+> Part of a set of small, dependency-free Arabic tools: **[أدوات عربية](https://gamal215.github.io/arabic-tools/)**.
+
 **Sort Arabic the way an Arabic reader expects, the same way everywhere.** One key function, one compare, one sort. Hamza forms, ta marbuta, alef maqsura, diacritics, tatweel and Arabic-Indic digits all handled, with the two real Arabic orders built in.
 
 Zero dependencies. Node 18 or newer. 17 tests.
