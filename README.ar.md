@@ -53,7 +53,7 @@ compare('كِتَابٌ', 'كتاب');   // 0 — التشكيل لا يؤثر �
 jsDelivr يقدّم المستودع مباشرة، بلا استنساخ:
 
 ```js
-import ' https://cdn.jsdelivr.net/gh/gamal215/tarteeb@main/src/index.mjs';
+import * as lib from 'https://cdn.jsdelivr.net/gh/gamal215/tarteeb@main/src/index.mjs';
 ```
 
 ## الترخيص
